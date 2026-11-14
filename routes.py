@@ -1,0 +1,24 @@
+from dataclasses import dataclass
+
+@dataclass(frozen=True)
+class RouteEffect:
+  ''' Parent class for route-induced biomarker effects. BEC rate changes are expressed per day. '''
+
+  be_marrow_release_delta: float = 0.0    # [/day] change in marrow-to-blood eosinophil release rate
+  be_tissue_recruitment_delta: float = 0.0       # [/day] change in rate of recruitment of BEs into tissue
+  be_depletion_delta: float = 0.0     # [/day] additional circulating eosinophil depletion rate
+  feno_drive_delta: float = 0.0             # relative change in FeNO drive
+  exposure_retention: float = 1.            # fraction of the previous day's route exposure retained
+  trigger_exposure: float = 1.              # increase in latent route exposure produced by one trigger
+
+@dataclass(frozen=True)
+class Benralizumab(RouteEffect):
+  be_depletion_delta: float = 5.938299459680069
+  exposure_retention: float = 0.956265989496255
+  trigger_exposure: float = 10.002893864323115
+
+@dataclass(frozen=True)
+class ICS(RouteEffect):
+  be_marrow_release_delta: float = -0.10945311515135535
+  feno_drive_delta: float = -0.8189307493741794
+  exposure_retention: float = .05  
