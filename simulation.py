@@ -44,8 +44,7 @@ def TimeStep(cohort: Cohort, route_effect_list: list[RouteEffect], triggered_rou
       current_exposure = previous_exposure * route_effect.exposure_retention
 
       # increase route exposure if triggered
-      if route_key in triggered_routes:
-        current_exposure += route_effect.trigger_exposure
+      current_exposure += triggered_routes.count(route_key) * route_effect.trigger_exposure
       patient.route_exposures[route_key] = current_exposure
 
       # calculate new activity
