@@ -18,6 +18,38 @@ class Benralizumab(RouteEffect):
   trigger_exposure: float = 10.002893864323115
 
 @dataclass(frozen=True)
+class Mepolizumab(RouteEffect):
+  be_marrow_release_delta: float = -0.33288562256432974
+  exposure_retention: float = 0.9641759979424951
+  trigger_exposure: float = 6.394974840707311
+
+@dataclass(frozen=True)
+class Depemokimab(RouteEffect):
+  be_marrow_release_delta: float = -0.32088618478904174
+  exposure_retention: float = 0.9856631986401876
+  trigger_exposure: float = 48.56086501464417
+  
+@dataclass(frozen=True)
+class Dupilumab(RouteEffect):
+  be_tissue_recruitment_delta: float = -0.13711702122087846
+  feno_drive_delta: float = -0.5437043612160479
+  exposure_retention: float = 0.9590615737072732
+
+@dataclass(frozen=True)
+class Tezepelumab(RouteEffect):
+  be_marrow_release_delta: float = -0.199520
+  feno_drive_delta: float = -0.406612
+  exposure_retention: float = 0.973693
+  trigger_exposure: float = 3.011026
+
+@dataclass(frozen=True)
+class OCS(RouteEffect):
+  be_marrow_release_delta: float = -0.2962383561668417
+  feno_drive_delta: float = -0.4520461593172392
+  exposure_retention: float = 0.05
+  trigger_exposure: float = 5.0
+  
+@dataclass(frozen=True)
 class ICS(RouteEffect):
   be_marrow_release_delta: float = -0.10945311515135535
   feno_drive_delta: float = -0.8189307493741794
