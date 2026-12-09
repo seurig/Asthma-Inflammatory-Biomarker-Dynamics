@@ -1,5 +1,7 @@
 # Asthma Inflammatory Biomarker Dynamics
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25024863.svg)](https://doi.org/10.5281/zenodo.25024863)
+
 A reduced-order, semi-mechanistic simulator of longitudinal blood eosinophil count (BEC) and fractional exhaled nitric oxide (FeNO) responses to asthma therapies. Companion code and input data for the manuscript **A semi-mechanistic model of longitudinal blood eosinophil and FeNO responses to asthma therapies** by Sebastian Seurig and Joachim H. Ficker.
 
 ## Model scope
