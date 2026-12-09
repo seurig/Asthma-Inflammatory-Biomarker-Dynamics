@@ -10,5 +10,7 @@ authors:
     given-names: Joachim H.
     orcid: "https://orcid.org/0000-0002-7175-5852"
 version: "1.0.0"
+date-released: "2026-12-09"
+doi: "10.5281/zenodo.25024863"
 repository-code: "https://github.com/seurig/Asthma-Inflammatory-Biomarker-Dynamics"
 license: MIT
