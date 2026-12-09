@@ -1,0 +1,25 @@
+Anchor,VerifiedSource,Model input,Source observation,Qualification
+Eosinophil lifespan,Wang et al. PK/PD,2.64,2.64 days,Model-fixed source assumption; not newly estimated in Wang et al.
+Benralizumab half-life,Yan et al. 2019,15.5,15.5 days,Corrected source Yan rather than Wang
+SOLANA day-3 remaining BEC,SOLANA 2020,0.06,94% reduction,"Representative fit baseline=400, not individual patient"
+Benralizumab first-dose study,Real-life 2019,0.06296796366760771,814.7 to 51.3 BEC cells/µL,Target is ratio from different population
+FENOtype half-lives,FENOtype,69.0,69h FP100; 55h FP500,Other half-life 55 h also present
+FENOtype low FeNO,FENOtype,34.0,71 to 34 ppb,"Day 14, low ICS proxy"
+FENOtype medium FeNO,FENOtype,27.0,71 to 27 ppb,"Day 14, medium ICS proxy"
+ICS low BEC reduction,Melhorn 2023,0.188,18.8% reduction,"Treatment class proxy, not identical cross-study doses"
+ICS medium BEC levels,Anderson 2017,0.6756756756756757,370 to 250 cells/µL,Steady-state approximation
+ICS high BEC increment,Lommatzsch 2019,0.5714285714285714,560 to 320 cells/µL,Cross-study ratio transfer
+Dupilumab linear elimination component,Zhang 2021,0.0418,0.0418 per day,Linear PK component only
+Dupilumab FeNO week24,Zhang 2025,0.581,41.9% median reduction,Median population reduction fit
+Dupilumab QUEST baseline BEC,"Wechsler et al. 2022, post hoc QUEST analysis (doi:10.1016/j.jaip.2022.05.019)",350.9,350.9,"Pooled dose regimens, mean"
+Dupilumab QUEST week4 BEC,"Wechsler et al. 2022, post hoc QUEST analysis (doi:10.1016/j.jaip.2022.05.019)",481.0,481.0,"Pooled dose regimens, mean"
+Dupilumab QUEST week52 BEC,"Wechsler et al. 2022, post hoc QUEST analysis (doi:10.1016/j.jaip.2022.05.019)",351.4,351.4,Nonfitted same-study check
+Mepolizumab MENSA baseline,FDA clinical pharmacology review p79 Fig4.24; https://www.fda.gov/media/95129/download,290.0,290 in 100mg SC arm,Geometric mean arm baseline
+Mepolizumab MENSA week32,FDA clinical pharmacology review p79 Fig4.24; https://www.fda.gov/media/95129/download,40.0,about 40 at week32,"Approximate sustained group suppression anchor, applied at model day 224; not an exact adult-only week-32 measurement."
+Depemokimab SWIFT1 baseline,SWIFT-1 NEJM,298.0,298,Source baseline
+Depemokimab SWIFT1 week2,Pavord et al. ERJ 2024 OA3647 (https://doi.org/10.1183/13993003.congress-2024.OA3647),0.2,within-arm 0.20,Within-arm not placebo-adjusted
+Depemokimab SWIFT1 week52,SWIFT-1 NEJM,0.17,83% reduction,Within-arm reduction
+Tezepelumab NAVIGATOR BEC,EMA 2022 Table 7,"{0: 326.7, 28: 191.2, 364: 163.8}",326.7 / 191.2 / 163.8,210mg Q4W mean (SD)
+Tezepelumab NAVIGATOR FeNO,EMA 2022 Table 8,"{0: 41.4, 28: 28.0, 364: 25.4}",41.4 / 28.0 / 25.4,210mg Q4W mean (SD)
+OCS 10-day BEC,Melhorn 2024,0.24,76% reduction,"Conference abstract, illustrative baseline"
+OCS 10-day FeNO,Melhorn 2024,0.58,42% reduction,"Conference abstract, illustrative baseline"

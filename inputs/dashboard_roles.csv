@@ -1,0 +1,26 @@
+#,Checkpoint,Study,Dashboard role,Marker,Published/reference column,Role decision rule,Eligibility clarification,Source URL
+1,SOLANA day 3,SOLANA,CAL,BEC ratio,0.06,Fitted checkpoint; not independent,,
+2,Single-dose day 28,Real-life first-dose benralizumab,CAL,BEC ratio,0.063,Fitted checkpoint; not independent,,
+3,SOLANA day 84,SOLANA,WSC,BEC ratio,0.08,Nonfitted observation from a source or research program informing other calibration values,,
+4,Melhorn BEC day 56,Melhorn ICS,CAL,BEC ratio,0.812,Fitted checkpoint; not independent,,
+5,Mehta day 7,Mehta,EXP,FeNO ratio,0.6624,Contextual or illustrative; excluded from external-study error summaries,Mehta 2009: 11 steroid-naive adults; mometasone 400 µg/day for eight weeks. Generic low-ICS category equivalence not established; contextual onset check.,https://pubmed.ncbi.nlm.nih.gov/19663124/
+6,FENOtype day 14,FENOtype,CAL,FeNO ratio,0.4789,Fitted checkpoint; not independent,,
+7,Melhorn day 56,Melhorn ICS,WSC,FeNO ratio,0.465,Nonfitted observation from a source or research program informing other calibration values,,
+8,Baseline recovery,Illustrative model reference,EXP,FeNO ratio,1.0,Contextual or illustrative; excluded from external-study error summaries,Assumed recovery ratio 1.0; not an observed trial endpoint.,
+9,QUEST week 4,QUEST,CAL,BEC ratio,1.3708,Fitted checkpoint; not independent,,
+10,QUEST week 52,QUEST,WSC,BEC ratio,1.0014,Nonfitted observation from a source or research program informing other calibration values,,
+11,Zhang week 24,Zhang 2025 Asia-Pacific phase III,CAL,FeNO ratio,0.581,Fitted checkpoint; not independent,,
+12,Chinese week 4,Chinese phase III mepolizumab,EXT,BEC ratio,0.1235,Separate-study comparison; descriptive only,"Separate study; geometric means; individual ICS category, controller history and adherence not reconstructed.",
+13,Chinese week 52,Chinese phase III mepolizumab,EXT,BEC ratio,0.116,Separate-study comparison; descriptive only,"Separate study; geometric means; individual ICS category, controller history and adherence not reconstructed.",
+14,SWIFT-1 week 2,SWIFT-1,WSC,BEC ratio,0.2,Nonfitted observation from a source or research program informing other calibration values,,https://doi.org/10.1183/13993003.congress-2024.OA3647
+15,SWIFT-1 week 52,SWIFT-1,CAL,BEC ratio,0.17,Fitted checkpoint; not independent,,
+16,SWIFT-2 week 52,SWIFT-2,EXT,BEC ratio,0.18,Separate-study comparison; descriptive only,,
+17,PATHWAY week 4,PATHWAY,EXT,BEC ratio,0.5833,Separate-study comparison; descriptive only,,
+18,PATHWAY week 52,PATHWAY,EXT,BEC ratio,0.4899,Separate-study comparison; descriptive only,,
+19,PATHWAY week 4,PATHWAY,EXT,FeNO ratio,0.7199,Separate-study comparison; descriptive only,,
+20,PATHWAY week 52,PATHWAY,EXT,FeNO ratio,0.7973,Separate-study comparison; descriptive only,,
+21,Melhorn 2024 day 10,Melhorn 2024 OCS,CAL,BEC ratio,0.24,Fitted checkpoint; not independent,,
+22,Melhorn 2023 day 10,Melhorn 2023 OCS,EXP,BEC ratio,0.197,Contextual or illustrative; excluded from external-study error summaries,Related Melhorn 2023/2024 research program; cohort overlap unverified. Earlier response limits inform OCS sensitivity bounds; not independent predictive evidence.,https://doi.org/10.1136/thorax-2023-BTSabstracts.314
+23,Day-2 study,Early OCS FeNO study,EXP,FeNO ratio,0.784,Contextual or illustrative; excluded from external-study error summaries,"1995 study: 21.6% exhaled NO decline at 48 h after 30 mg oral prednisolone. Full regimen, population and measurement/statistical comparability unestablished.",https://pubmed.ncbi.nlm.nih.gov/7663801/
+24,Melhorn 2024 day 10,Melhorn 2024 OCS,CAL,FeNO ratio,0.58,Fitted checkpoint; not independent,,
+25,Melhorn 2023 day 10,Melhorn 2023 OCS,EXP,FeNO ratio,0.652,Contextual or illustrative; excluded from external-study error summaries,Related Melhorn 2023/2024 research program; cohort overlap unverified. Earlier response limits inform OCS sensitivity bounds; not independent predictive evidence.,https://doi.org/10.1136/thorax-2023-BTSabstracts.314

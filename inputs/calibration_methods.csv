@@ -1,0 +1,14 @@
+Procedure,Input_IDs,Method,Objective,Bounds,Initial,Fixed_inputs
+Benralizumab,"B01,B02",least_squares,"[B3/B0−0.060, B28/B0−51.3/814.7]","depletion [0,50]; trigger [0,100]","[6,12]",B0=400; exposure t½=15.5d; single dose day0
+ICS low FeNO,I01,brentq,F14/F0−34/71,"FeNO Δ [-.999,0]",root bracket,F0=71; retention=.05; trigger=1; daily ICS
+ICS medium FeNO,I02,brentq,F14/F0−27/71,"FeNO Δ [-.999,0]",root bracket,F0=71; retention=.05; trigger=1; daily ICS
+ICS low BEC,I03,brentq,B56/B0−.812,"marrow Δ [−0.379+1e−9,0]",root bracket,B0=400 illustrative; retention=.05; trigger=1
+ICS medium BEC,I04,conditional inversion,"Δ=r0(R−1)/A∞, R=250/370; A∞=1−exp[−1/(1−.05)]",not applicable,not applicable,r0=.379/day; cross-population near-steady target
+ICS high BEC,I05,conditional inversion,"Δ=r0(R−1)/A∞, R=(250/370)(320/560)",not applicable,not applicable,r0=.379/day; chained cross-study ratios
+Dupilumab BEC,D01,brentq,B28/B0−481/350.9,"recruitment Δ [−0.303+1e−6,0]",root bracket,B0=350.9; F0=40 illustrative; 400 mg load + 200 mg Q14d; retention=exp(−.0418)
+Dupilumab FeNO,D02,brentq,F168/F0−.581,"FeNO Δ [−.999,0]",root bracket,F0=40 illustrative; 400 mg load + 200 mg Q14d; retention=exp(−.0418)
+Mepolizumab BEC,M01,brentq,B224/B0−40/290,"marrow Δ [−0.379+1e−9,0]",root bracket,B0=290; half-life=19d; activity trough=.90 imposed; Q28d
+Depemokimab BEC,P01,brentq,B364/B0−.17,"marrow Δ [−0.379+1e−9,0]",root bracket,B0=298; half-life=48d; activity trough=.97 imposed; Q182d
+Tezepelumab joint,"T01,T02,T03,T04",least_squares,"[(B28−191.2)/326.7, (B364−163.8)/326.7, (F28−28)/41.4, (F364−25.4)/41.4]","marrow [−.379+1e−6,0]; FeNO [−.999,0]; trigger [.01,10]","[-.2,−.4,3]",B0=326.7; F0=41.4; t½=26d; Q28d
+OCS BEC,O01,brentq,B10/B0−.24,"marrow Δ [−.379+1e−9,0]",root bracket,B0=400 illustrative; 10 daily doses; retention=.05; trigger=5
+OCS FeNO,O02,brentq,F10/F0−.58,"FeNO Δ [−.999,0]",root bracket,F0=60 illustrative; 10 daily doses; retention=.05; trigger=5
