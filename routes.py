@@ -49,8 +49,39 @@ class OCS(RouteEffect):
   exposure_retention: float = 0.05
   trigger_exposure: float = 5.0
   
+
+
 @dataclass(frozen=True)
 class ICS(RouteEffect):
-  be_marrow_release_delta: float = -0.10945311515135535
-  feno_drive_delta: float = -0.8189307493741794
-  exposure_retention: float = .05  
+    dose_category: str = "high"
+
+    def __post_init__(self):
+
+        parameters = {
+            "low": {
+                "be_marrow_release_delta": -0.10945311515135535,
+                "feno_drive_delta": -0.8189307493741794,
+                "exposure_retention": 0.05,
+                "trigger_exposure": 1.0,
+            },
+            "medium": {
+                "be_marrow_release_delta": -0.18882078507889075,
+                "feno_drive_delta": -0.9738635938503755,
+                "exposure_retention": 0.05,
+                "trigger_exposure": 1.0,
+            },
+            "high": {
+                "be_marrow_release_delta": -0.3574107717564718,
+                "feno_drive_delta": -0.9738635938503755,
+                "exposure_retention": 0.05,
+                "trigger_exposure": 1.0,
+            },
+        }
+
+        if self.dose_category not in parameters:
+            raise ValueError(
+                f"Unknown ICS dose category: {self.dose_category}"
+            )
+
+        for name, value in parameters[self.dose_category].items():
+            object.__setattr__(self, name, value)
